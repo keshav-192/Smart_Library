@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/admin_nav_graph"
+    app:startDestination="@id/nav_admin_dashboard">
+
+    <fragment
+        android:id="@+id/nav_admin_dashboard"
+        android:name="com.example.myapplication.fragments.admin.AdminDashboardFragment"
+        android:label="Admin Dashboard"
+        tools:layout="@layout/fragment_admin_dashboard">
+        <action
+            android:id="@+id/action_nav_admin_dashboard_to_nav_catalog"
+            app:destination="@id/nav_catalog" />
+    </fragment>
+    <fragment
+        android:id="@+id/nav_catalog"
+        android:name="com.example.myapplication.fragments.CatalogFragment"
+        android:label="Manage Books"
+        tools:layout="@layout/fragment_catalog" />
+    <fragment
+        android:id="@+id/nav_user_search"
+        android:name="com.example.myapplication.fragments.admin.UserSearchFragment"
+        android:label="Search User"
+        tools:layout="@layout/fragment_user_search">
+        <action
+            android:id="@+id/action_nav_user_search_to_nav_user_details"
+            app:destination="@id/nav_user_details" />
+    </fragment>
+    <fragment
+        android:id="@+id/nav_user_details"
+        android:name="com.example.myapplication.fragments.admin.UserDetailsFragment"
+        android:label="User Details"
+        tools:layout="@layout/fragment_user_details">
+        <argument
+            android:name="userId"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/nav_transaction"
+        android:name="com.example.myapplication.fragments.admin.TransactionFragment"
+        android:label="Transaction"
+        tools:layout="@layout/fragment_transaction" />
+    <fragment
+        android:id="@+id/nav_defaulters"
+        android:name="com.example.myapplication.fragments.admin.DefaultersFragment"
+        android:label="Defaulters"
+        tools:layout="@layout/fragment_defaulters" />
+    <fragment
+        android:id="@+id/nav_admin_profile"
+        android:name="com.example.myapplication.fragments.admin.AdminProfileFragment"
+        android:label="Admin Profile"
+        tools:layout="@layout/fragment_admin_profile" />
+    <fragment
+        android:id="@+id/nav_manage_admins"
+        android:name="com.example.myapplication.fragments.admin.ManageAdminsFragment"
+        android:label="Manage Admins"
+        tools:layout="@layout/fragment_manage_admins" />
+</navigation>

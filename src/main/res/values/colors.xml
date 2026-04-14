@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Minimal Palette -->
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1E40AF</color>
+    <color name="accent">#10B981</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#111827</color>
+    <color name="gray">#6B7280</color>
+    <color name="light_gray">#F9FAFB</color>
+    <color name="border_color">#E5E7EB</color>
+
+    <!-- Functional Colors -->
+    <color name="red">#EF4444</color>
+    <color name="green">#10B981</color>
+    <color name="amber">#F59E0B</color>
+    <color name="indigo">#6366F1</color>
+
+    <!-- Subtle Backgrounds for Badges/Strips -->
+    <color name="blue_subtle">#EFF6FF</color>
+    <color name="green_subtle">#ECFDF5</color>
+    <color name="red_subtle">#FEF2F2</color>
+    <color name="amber_subtle">#FFFBEB</color>
+
+    <color name="nav_indicator">#DBEAFE</color>
+    <color name="shadow_color">#1A000000</color>
+
+    <!-- Support for Illustration Assets (Non-Theme Colors) -->
+    <color name="terracotta">#E2725B</color>
+    <color name="muted_orange">#F4A460</color>
+    <color name="cream">#FFFDD0</color>
+    <color name="book_brown">#8B4513</color>
+    <color name="tea_cup">#F0F0F0</color>
+</resources>

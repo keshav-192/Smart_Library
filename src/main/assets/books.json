@@ -1,0 +1,2502 @@
+[
+  {
+    "book_name": "Manufacturing Engineering: Implementation Guide",
+    "author": "Jeffrey Ullman",
+    "quantity": 11
+  },
+  {
+    "book_name": "Strength of Materials: Principles",
+    "author": "Herbert Schildt",
+    "quantity": 9
+  },
+  {
+    "book_name": "Computer Networks: Design and Analysis",
+    "author": "Herbert Schildt",
+    "quantity": 3
+  },
+  {
+    "book_name": "Machine Learning: Foundations",
+    "author": "Thomas H. Cormen",
+    "quantity": 16
+  },
+  {
+    "book_name": "Cloud Computing: An Introduction",
+    "author": "Gilbert Strang",
+    "quantity": 2
+  },
+  {
+    "book_name": "Digital Signal Processing: Implementation Guide",
+    "author": "Jeffrey Ullman",
+    "quantity": 14
+  },
+  {
+    "book_name": "Computer Architecture: A Modern Approach",
+    "author": "John L. Hennessy",
+    "quantity": 7
+  },
+  {
+    "book_name": "Cyber Security: Practical Guide",
+    "author": "Bjarne Stroustrup",
+    "quantity": 16
+  },
+  {
+    "book_name": "Control Systems: Foundations",
+    "author": "Ian Goodfellow",
+    "quantity": 18
+  },
+  {
+    "book_name": "Embedded Systems: Foundations",
+    "author": "David Patterson",
+    "quantity": 17
+  },
+  {
+    "book_name": "Operating Systems: Theory and Practice",
+    "author": "Bjarne Stroustrup",
+    "quantity": 8
+  },
+  {
+    "book_name": "Distributed Systems: Principles",
+    "author": "Peter Norvig",
+    "quantity": 14
+  },
+  {
+    "book_name": "Probability and Statistics: Case Studies",
+    "author": "David Patterson",
+    "quantity": 13
+  },
+  {
+    "book_name": "Database Systems: System Design",
+    "author": "Ian Goodfellow",
+    "quantity": 20
+  },
+  {
+    "book_name": "Algorithms: Principles",
+    "author": "Stuart Russell",
+    "quantity": 5
+  },
+  {
+    "book_name": "Machine Learning: Implementation Guide",
+    "author": "Gilbert Strang",
+    "quantity": 10
+  },
+  {
+    "book_name": "Cyber Security: Advanced Topics",
+    "author": "James F. Kurose",
+    "quantity": 6
+  },
+  {
+    "book_name": "Computer Networks: An Introduction",
+    "author": "Yoshua Bengio",
+    "quantity": 18
+  },
+  {
+    "book_name": "Fluid Mechanics: Principles",
+    "author": "Andrew Ng",
+    "quantity": 19
+  },
+  {
+    "book_name": "Power Systems: Comprehensive Guide",
+    "author": "Stuart Russell",
+    "quantity": 17
+  },
+  {
+    "book_name": "Digital Signal Processing: Core Concepts",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 20
+  },
+  {
+    "book_name": "Artificial Intelligence: System Design",
+    "author": "Andrew Ng",
+    "quantity": 3
+  },
+  {
+    "book_name": "Machine Learning: Design and Analysis",
+    "author": "E. Balagurusamy",
+    "quantity": 13
+  },
+  {
+    "book_name": "Software Engineering: Implementation Guide",
+    "author": "Ian Goodfellow",
+    "quantity": 4
+  },
+  {
+    "book_name": "Compiler Design: Techniques and Methods",
+    "author": "John L. Hennessy",
+    "quantity": 6
+  },
+  {
+    "book_name": "Distributed Systems: Fundamentals",
+    "author": "Ian Goodfellow",
+    "quantity": 1
+  },
+  {
+    "book_name": "Electrical Circuits: An Introduction",
+    "author": "Peter Norvig",
+    "quantity": 10
+  },
+  {
+    "book_name": "Distributed Systems: Core Concepts",
+    "author": "Jeffrey Ullman",
+    "quantity": 14
+  },
+  {
+    "book_name": "Engineering Mechanics: Core Concepts",
+    "author": "E. Balagurusamy",
+    "quantity": 16
+  },
+  {
+    "book_name": "Software Engineering: System Design",
+    "author": "David Patterson",
+    "quantity": 5
+  },
+  {
+    "book_name": "Electrical Circuits: System Design",
+    "author": "Thomas H. Cormen",
+    "quantity": 8
+  },
+  {
+    "book_name": "Data Structures: Core Concepts",
+    "author": "Abraham Silberschatz",
+    "quantity": 5
+  },
+  {
+    "book_name": "Microprocessors: Design and Analysis",
+    "author": "Herbert Schildt",
+    "quantity": 2
+  },
+  {
+    "book_name": "Compiler Design: Foundations",
+    "author": "David Patterson",
+    "quantity": 16
+  },
+  {
+    "book_name": "Strength of Materials: Core Concepts",
+    "author": "Jeffrey Ullman",
+    "quantity": 5
+  },
+  {
+    "book_name": "Machine Learning: Case Studies",
+    "author": "Peter Norvig",
+    "quantity": 6
+  },
+  {
+    "book_name": "Artificial Intelligence: Practical Guide",
+    "author": "James F. Kurose",
+    "quantity": 2
+  },
+  {
+    "book_name": "Engineering Mechanics: Foundations",
+    "author": "James F. Kurose",
+    "quantity": 5
+  },
+  {
+    "book_name": "Theory of Computation: A Modern Approach",
+    "author": "Keith W. Ross",
+    "quantity": 9
+  },
+  {
+    "book_name": "Artificial Intelligence: Theory and Practice",
+    "author": "Andrew Ng",
+    "quantity": 7
+  },
+  {
+    "book_name": "Data Structures: Case Studies",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 19
+  },
+  {
+    "book_name": "Electrical Circuits: Essentials",
+    "author": "Thomas H. Cormen",
+    "quantity": 12
+  },
+  {
+    "book_name": "Software Engineering: An Introduction",
+    "author": "Jeffrey Ullman",
+    "quantity": 8
+  },
+  {
+    "book_name": "Microprocessors: System Design",
+    "author": "Ian Goodfellow",
+    "quantity": 11
+  },
+  {
+    "book_name": "Thermodynamics: Concepts and Applications",
+    "author": "Keith W. Ross",
+    "quantity": 20
+  },
+  {
+    "book_name": "Computer Networks: Concepts and Applications",
+    "author": "Gilbert Strang",
+    "quantity": 14
+  },
+  {
+    "book_name": "Machine Learning: Core Concepts",
+    "author": "Stuart Russell",
+    "quantity": 9
+  },
+  {
+    "book_name": "Probability and Statistics: Essentials",
+    "author": "Peter Norvig",
+    "quantity": 5
+  },
+  {
+    "book_name": "Control Systems: Core Concepts",
+    "author": "Ian Goodfellow",
+    "quantity": 7
+  },
+  {
+    "book_name": "Linear Algebra: Foundations",
+    "author": "E. Balagurusamy",
+    "quantity": 7
+  },
+  {
+    "book_name": "Engineering Mechanics: Techniques and Methods",
+    "author": "David Patterson",
+    "quantity": 1
+  },
+  {
+    "book_name": "Cyber Security: Implementation Guide",
+    "author": "Jeffrey Ullman",
+    "quantity": 1
+  },
+  {
+    "book_name": "Engineering Mechanics: Advanced Topics",
+    "author": "Yoshua Bengio",
+    "quantity": 6
+  },
+  {
+    "book_name": "Strength of Materials: Advanced Topics",
+    "author": "E. Balagurusamy",
+    "quantity": 17
+  },
+  {
+    "book_name": "Discrete Mathematics: Concepts and Applications",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 13
+  },
+  {
+    "book_name": "Big Data Analytics: Comprehensive Guide",
+    "author": "Herbert Schildt",
+    "quantity": 18
+  },
+  {
+    "book_name": "Strength of Materials: Theory and Practice",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 13
+  },
+  {
+    "book_name": "Theory of Computation: Fundamentals",
+    "author": "Peter Norvig",
+    "quantity": 1
+  },
+  {
+    "book_name": "Thermodynamics: Advanced Topics",
+    "author": "Ian Goodfellow",
+    "quantity": 19
+  },
+  {
+    "book_name": "Microprocessors: Principles",
+    "author": "Thomas H. Cormen",
+    "quantity": 15
+  },
+  {
+    "book_name": "Database Systems: Concepts and Applications",
+    "author": "Herbert Schildt",
+    "quantity": 13
+  },
+  {
+    "book_name": "Microprocessors: Theory and Practice",
+    "author": "Alfred V. Aho",
+    "quantity": 7
+  },
+  {
+    "book_name": "Data Structures: Advanced Topics",
+    "author": "James F. Kurose",
+    "quantity": 15
+  },
+  {
+    "book_name": "Electrical Circuits: Principles",
+    "author": "Jeffrey Ullman",
+    "quantity": 20
+  },
+  {
+    "book_name": "Theory of Computation: Comprehensive Guide",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 6
+  },
+  {
+    "book_name": "Big Data Analytics: Fundamentals",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 7
+  },
+  {
+    "book_name": "Artificial Intelligence: Core Concepts",
+    "author": "Andrew Ng",
+    "quantity": 6
+  },
+  {
+    "book_name": "Power Systems: Core Concepts",
+    "author": "David Patterson",
+    "quantity": 15
+  },
+  {
+    "book_name": "Database Systems: Principles",
+    "author": "Peter Norvig",
+    "quantity": 14
+  },
+  {
+    "book_name": "Computer Networks: Techniques and Methods",
+    "author": "Yoshua Bengio",
+    "quantity": 2
+  },
+  {
+    "book_name": "Software Engineering: Concepts and Applications",
+    "author": "David Patterson",
+    "quantity": 20
+  },
+  {
+    "book_name": "Algorithms: Practical Guide",
+    "author": "Alfred V. Aho",
+    "quantity": 14
+  },
+  {
+    "book_name": "Electrical Circuits: Implementation Guide",
+    "author": "Thomas H. Cormen",
+    "quantity": 3
+  },
+  {
+    "book_name": "Manufacturing Engineering: Advanced Topics",
+    "author": "Yoshua Bengio",
+    "quantity": 18
+  },
+  {
+    "book_name": "Discrete Mathematics: An Introduction",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 1
+  },
+  {
+    "book_name": "Artificial Intelligence: An Introduction",
+    "author": "Herbert Schildt",
+    "quantity": 6
+  },
+  {
+    "book_name": "Computer Architecture: An Introduction",
+    "author": "David Patterson",
+    "quantity": 9
+  },
+  {
+    "book_name": "Cyber Security: Principles",
+    "author": "Ian Goodfellow",
+    "quantity": 9
+  },
+  {
+    "book_name": "Cyber Security: Design and Analysis",
+    "author": "Bjarne Stroustrup",
+    "quantity": 4
+  },
+  {
+    "book_name": "Theory of Computation: Advanced Topics",
+    "author": "Alfred V. Aho",
+    "quantity": 10
+  },
+  {
+    "book_name": "Computer Networks: Implementation Guide",
+    "author": "Andrew Ng",
+    "quantity": 5
+  },
+  {
+    "book_name": "Embedded Systems: System Design",
+    "author": "Michael Sipser",
+    "quantity": 6
+  },
+  {
+    "book_name": "Digital Logic Design: Theory and Practice",
+    "author": "Douglas Comer",
+    "quantity": 13
+  },
+  {
+    "book_name": "Cyber Security: Foundations",
+    "author": "Ian Goodfellow",
+    "quantity": 15
+  },
+  {
+    "book_name": "Embedded Systems: Advanced Topics",
+    "author": "Bjarne Stroustrup",
+    "quantity": 18
+  },
+  {
+    "book_name": "Microprocessors: An Introduction",
+    "author": "John L. Hennessy",
+    "quantity": 2
+  },
+  {
+    "book_name": "Discrete Mathematics: System Design",
+    "author": "Abraham Silberschatz",
+    "quantity": 12
+  },
+  {
+    "book_name": "Digital Logic Design: Concepts and Applications",
+    "author": "John L. Hennessy",
+    "quantity": 17
+  },
+  {
+    "book_name": "Cyber Security: Case Studies",
+    "author": "David Patterson",
+    "quantity": 14
+  },
+  {
+    "book_name": "Probability and Statistics: A Modern Approach",
+    "author": "Michael Sipser",
+    "quantity": 10
+  },
+  {
+    "book_name": "Operating Systems: Design and Analysis",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 3
+  },
+  {
+    "book_name": "Data Structures: Techniques and Methods",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 13
+  },
+  {
+    "book_name": "Compiler Design: Concepts and Applications",
+    "author": "Stuart Russell",
+    "quantity": 10
+  },
+  {
+    "book_name": "Compiler Design: Advanced Topics",
+    "author": "Douglas Comer",
+    "quantity": 1
+  },
+  {
+    "book_name": "Thermodynamics: Implementation Guide",
+    "author": "James F. Kurose",
+    "quantity": 20
+  },
+  {
+    "book_name": "Data Structures: Concepts and Applications",
+    "author": "Jeffrey Ullman",
+    "quantity": 11
+  },
+  {
+    "book_name": "Algorithms: Theory and Practice",
+    "author": "Keith W. Ross",
+    "quantity": 14
+  },
+  {
+    "book_name": "Theory of Computation: Theory and Practice",
+    "author": "Ian Goodfellow",
+    "quantity": 20
+  },
+  {
+    "book_name": "Database Systems: Practical Guide",
+    "author": "Keith W. Ross",
+    "quantity": 20
+  },
+  {
+    "book_name": "Control Systems: Implementation Guide",
+    "author": "Jeffrey Ullman",
+    "quantity": 2
+  },
+  {
+    "book_name": "Computer Architecture: Fundamentals",
+    "author": "Alfred V. Aho",
+    "quantity": 11
+  },
+  {
+    "book_name": "Algorithms: Advanced Topics",
+    "author": "Ian Goodfellow",
+    "quantity": 20
+  },
+  {
+    "book_name": "Electrical Circuits: Theory and Practice",
+    "author": "E. Balagurusamy",
+    "quantity": 20
+  },
+  {
+    "book_name": "Linear Algebra: An Introduction",
+    "author": "David Patterson",
+    "quantity": 7
+  },
+  {
+    "book_name": "Computer Networks: Case Studies",
+    "author": "Keith W. Ross",
+    "quantity": 1
+  },
+  {
+    "book_name": "Electrical Circuits: Concepts and Applications",
+    "author": "Keith W. Ross",
+    "quantity": 18
+  },
+  {
+    "book_name": "Thermodynamics: System Design",
+    "author": "Gilbert Strang",
+    "quantity": 17
+  },
+  {
+    "book_name": "Microprocessors: Practical Guide",
+    "author": "Stuart Russell",
+    "quantity": 11
+  },
+  {
+    "book_name": "Thermodynamics: Case Studies",
+    "author": "Ian Goodfellow",
+    "quantity": 4
+  },
+  {
+    "book_name": "Linear Algebra: Techniques and Methods",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 18
+  },
+  {
+    "book_name": "Engineering Mechanics: Fundamentals",
+    "author": "Gilbert Strang",
+    "quantity": 4
+  },
+  {
+    "book_name": "Artificial Intelligence: A Modern Approach",
+    "author": "Andrew Ng",
+    "quantity": 11
+  },
+  {
+    "book_name": "Discrete Mathematics: Case Studies",
+    "author": "Stuart Russell",
+    "quantity": 13
+  },
+  {
+    "book_name": "Theory of Computation: Foundations",
+    "author": "David Patterson",
+    "quantity": 5
+  },
+  {
+    "book_name": "Computer Architecture: Techniques and Methods",
+    "author": "Peter Norvig",
+    "quantity": 13
+  },
+  {
+    "book_name": "Cyber Security: Concepts and Applications",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 2
+  },
+  {
+    "book_name": "Data Structures: System Design",
+    "author": "Bjarne Stroustrup",
+    "quantity": 2
+  },
+  {
+    "book_name": "Power Systems: Implementation Guide",
+    "author": "James F. Kurose",
+    "quantity": 1
+  },
+  {
+    "book_name": "Manufacturing Engineering: An Introduction",
+    "author": "Peter Norvig",
+    "quantity": 10
+  },
+  {
+    "book_name": "Cloud Computing: Design and Analysis",
+    "author": "Douglas Comer",
+    "quantity": 7
+  },
+  {
+    "book_name": "Distributed Systems: Design and Analysis",
+    "author": "Keith W. Ross",
+    "quantity": 1
+  },
+  {
+    "book_name": "Theory of Computation: Practical Guide",
+    "author": "Stuart Russell",
+    "quantity": 13
+  },
+  {
+    "book_name": "Computer Architecture: Concepts and Applications",
+    "author": "Peter Norvig",
+    "quantity": 3
+  },
+  {
+    "book_name": "Machine Learning: Theory and Practice",
+    "author": "Ian Goodfellow",
+    "quantity": 4
+  },
+  {
+    "book_name": "Embedded Systems: Principles",
+    "author": "Andrew Ng",
+    "quantity": 5
+  },
+  {
+    "book_name": "Software Engineering: Techniques and Methods",
+    "author": "Peter Norvig",
+    "quantity": 3
+  },
+  {
+    "book_name": "Control Systems: System Design",
+    "author": "Jeffrey Ullman",
+    "quantity": 18
+  },
+  {
+    "book_name": "Discrete Mathematics: Techniques and Methods",
+    "author": "David Patterson",
+    "quantity": 5
+  },
+  {
+    "book_name": "Engineering Mechanics: A Modern Approach",
+    "author": "Alfred V. Aho",
+    "quantity": 11
+  },
+  {
+    "book_name": "Manufacturing Engineering: Practical Guide",
+    "author": "Peter Norvig",
+    "quantity": 11
+  },
+  {
+    "book_name": "Digital Logic Design: Design and Analysis",
+    "author": "Gilbert Strang",
+    "quantity": 8
+  },
+  {
+    "book_name": "Big Data Analytics: Foundations",
+    "author": "Stuart Russell",
+    "quantity": 20
+  },
+  {
+    "book_name": "Theory of Computation: System Design",
+    "author": "E. Balagurusamy",
+    "quantity": 5
+  },
+  {
+    "book_name": "Microprocessors: Implementation Guide",
+    "author": "John L. Hennessy",
+    "quantity": 1
+  },
+  {
+    "book_name": "Theory of Computation: Essentials",
+    "author": "Stuart Russell",
+    "quantity": 7
+  },
+  {
+    "book_name": "Data Structures: Foundations",
+    "author": "James F. Kurose",
+    "quantity": 13
+  },
+  {
+    "book_name": "Digital Logic Design: Practical Guide",
+    "author": "James F. Kurose",
+    "quantity": 8
+  },
+  {
+    "book_name": "Data Structures: Practical Guide",
+    "author": "Thomas H. Cormen",
+    "quantity": 6
+  },
+  {
+    "book_name": "Embedded Systems: Essentials",
+    "author": "David Patterson",
+    "quantity": 13
+  },
+  {
+    "book_name": "Electrical Circuits: Fundamentals",
+    "author": "Michael Sipser",
+    "quantity": 13
+  },
+  {
+    "book_name": "Strength of Materials: Case Studies",
+    "author": "Andrew Ng",
+    "quantity": 8
+  },
+  {
+    "book_name": "Operating Systems: Concepts and Applications",
+    "author": "Jeffrey Ullman",
+    "quantity": 2
+  },
+  {
+    "book_name": "Digital Signal Processing: Practical Guide",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 15
+  },
+  {
+    "book_name": "Strength of Materials: System Design",
+    "author": "Douglas Comer",
+    "quantity": 2
+  },
+  {
+    "book_name": "Discrete Mathematics: Core Concepts",
+    "author": "Ian Goodfellow",
+    "quantity": 6
+  },
+  {
+    "book_name": "Fluid Mechanics: Foundations",
+    "author": "Abraham Silberschatz",
+    "quantity": 9
+  },
+  {
+    "book_name": "Distributed Systems: Comprehensive Guide",
+    "author": "David Patterson",
+    "quantity": 19
+  },
+  {
+    "book_name": "Embedded Systems: Comprehensive Guide",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 11
+  },
+  {
+    "book_name": "Digital Signal Processing: Design and Analysis",
+    "author": "Yoshua Bengio",
+    "quantity": 8
+  },
+  {
+    "book_name": "Cloud Computing: System Design",
+    "author": "Abraham Silberschatz",
+    "quantity": 20
+  },
+  {
+    "book_name": "Linear Algebra: Fundamentals",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 3
+  },
+  {
+    "book_name": "Digital Signal Processing: System Design",
+    "author": "Gilbert Strang",
+    "quantity": 17
+  },
+  {
+    "book_name": "Probability and Statistics: Advanced Topics",
+    "author": "Andrew Ng",
+    "quantity": 15
+  },
+  {
+    "book_name": "Digital Logic Design: Advanced Topics",
+    "author": "Bjarne Stroustrup",
+    "quantity": 18
+  },
+  {
+    "book_name": "Embedded Systems: A Modern Approach",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 4
+  },
+  {
+    "book_name": "Discrete Mathematics: A Modern Approach",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 2
+  },
+  {
+    "book_name": "Microprocessors: Fundamentals",
+    "author": "Andrew Ng",
+    "quantity": 20
+  },
+  {
+    "book_name": "Thermodynamics: An Introduction",
+    "author": "Douglas Comer",
+    "quantity": 10
+  },
+  {
+    "book_name": "Control Systems: Case Studies",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 2
+  },
+  {
+    "book_name": "Compiler Design: Theory and Practice",
+    "author": "Abraham Silberschatz",
+    "quantity": 9
+  },
+  {
+    "book_name": "Microprocessors: Concepts and Applications",
+    "author": "Stuart Russell",
+    "quantity": 1
+  },
+  {
+    "book_name": "Engineering Mechanics: Practical Guide",
+    "author": "Yoshua Bengio",
+    "quantity": 18
+  },
+  {
+    "book_name": "Distributed Systems: Advanced Topics",
+    "author": "Douglas Comer",
+    "quantity": 17
+  },
+  {
+    "book_name": "Control Systems: Design and Analysis",
+    "author": "Andrew Ng",
+    "quantity": 6
+  },
+  {
+    "book_name": "Operating Systems: Fundamentals",
+    "author": "Alfred V. Aho",
+    "quantity": 6
+  },
+  {
+    "book_name": "Manufacturing Engineering: A Modern Approach",
+    "author": "Thomas H. Cormen",
+    "quantity": 9
+  },
+  {
+    "book_name": "Control Systems: Essentials",
+    "author": "Yoshua Bengio",
+    "quantity": 17
+  },
+  {
+    "book_name": "Database Systems: Case Studies",
+    "author": "Gilbert Strang",
+    "quantity": 8
+  },
+  {
+    "book_name": "Big Data Analytics: An Introduction",
+    "author": "Herbert Schildt",
+    "quantity": 12
+  },
+  {
+    "book_name": "Strength of Materials: Design and Analysis",
+    "author": "John L. Hennessy",
+    "quantity": 5
+  },
+  {
+    "book_name": "Power Systems: Fundamentals",
+    "author": "Stuart Russell",
+    "quantity": 16
+  },
+  {
+    "book_name": "Probability and Statistics: Principles",
+    "author": "Gilbert Strang",
+    "quantity": 14
+  },
+  {
+    "book_name": "Discrete Mathematics: Design and Analysis",
+    "author": "Thomas H. Cormen",
+    "quantity": 13
+  },
+  {
+    "book_name": "Probability and Statistics: Comprehensive Guide",
+    "author": "Bjarne Stroustrup",
+    "quantity": 13
+  },
+  {
+    "book_name": "Manufacturing Engineering: Foundations",
+    "author": "Herbert Schildt",
+    "quantity": 17
+  },
+  {
+    "book_name": "Compiler Design: Fundamentals",
+    "author": "Stuart Russell",
+    "quantity": 8
+  },
+  {
+    "book_name": "Software Engineering: Essentials",
+    "author": "Douglas Comer",
+    "quantity": 18
+  },
+  {
+    "book_name": "Computer Architecture: Theory and Practice",
+    "author": "John L. Hennessy",
+    "quantity": 10
+  },
+  {
+    "book_name": "Distributed Systems: Concepts and Applications",
+    "author": "Peter Norvig",
+    "quantity": 12
+  },
+  {
+    "book_name": "Data Structures: Principles",
+    "author": "Gilbert Strang",
+    "quantity": 14
+  },
+  {
+    "book_name": "Fluid Mechanics: Practical Guide",
+    "author": "Peter Norvig",
+    "quantity": 5
+  },
+  {
+    "book_name": "Digital Signal Processing: Concepts and Applications",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 11
+  },
+  {
+    "book_name": "Manufacturing Engineering: Case Studies",
+    "author": "Stuart Russell",
+    "quantity": 15
+  },
+  {
+    "book_name": "Manufacturing Engineering: Design and Analysis",
+    "author": "Jeffrey Ullman",
+    "quantity": 10
+  },
+  {
+    "book_name": "Digital Logic Design: System Design",
+    "author": "Yoshua Bengio",
+    "quantity": 5
+  },
+  {
+    "book_name": "Linear Algebra: System Design",
+    "author": "Bjarne Stroustrup",
+    "quantity": 11
+  },
+  {
+    "book_name": "Thermodynamics: Fundamentals",
+    "author": "Yoshua Bengio",
+    "quantity": 20
+  },
+  {
+    "book_name": "Theory of Computation: Core Concepts",
+    "author": "E. Balagurusamy",
+    "quantity": 4
+  },
+  {
+    "book_name": "Artificial Intelligence: Foundations",
+    "author": "Ian Goodfellow",
+    "quantity": 16
+  },
+  {
+    "book_name": "Power Systems: Advanced Topics",
+    "author": "Jeffrey Ullman",
+    "quantity": 16
+  },
+  {
+    "book_name": "Engineering Mechanics: Essentials",
+    "author": "Keith W. Ross",
+    "quantity": 19
+  },
+  {
+    "book_name": "Computer Networks: Practical Guide",
+    "author": "Stuart Russell",
+    "quantity": 16
+  },
+  {
+    "book_name": "Cyber Security: An Introduction",
+    "author": "Stuart Russell",
+    "quantity": 11
+  },
+  {
+    "book_name": "Machine Learning: An Introduction",
+    "author": "Andrew Ng",
+    "quantity": 9
+  },
+  {
+    "book_name": "Electrical Circuits: Core Concepts",
+    "author": "Stuart Russell",
+    "quantity": 17
+  },
+  {
+    "book_name": "Digital Logic Design: Foundations",
+    "author": "Ian Goodfellow",
+    "quantity": 7
+  },
+  {
+    "book_name": "Compiler Design: Essentials",
+    "author": "Ian Goodfellow",
+    "quantity": 6
+  },
+  {
+    "book_name": "Digital Logic Design: A Modern Approach",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 9
+  },
+  {
+    "book_name": "Cloud Computing: Theory and Practice",
+    "author": "David Patterson",
+    "quantity": 2
+  },
+  {
+    "book_name": "Digital Signal Processing: Case Studies",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 17
+  },
+  {
+    "book_name": "Digital Signal Processing: A Modern Approach",
+    "author": "Jeffrey Ullman",
+    "quantity": 3
+  },
+  {
+    "book_name": "Fluid Mechanics: Comprehensive Guide",
+    "author": "Abraham Silberschatz",
+    "quantity": 10
+  },
+  {
+    "book_name": "Software Engineering: Design and Analysis",
+    "author": "Gilbert Strang",
+    "quantity": 1
+  },
+  {
+    "book_name": "Manufacturing Engineering: System Design",
+    "author": "Keith W. Ross",
+    "quantity": 10
+  },
+  {
+    "book_name": "Machine Learning: Concepts and Applications",
+    "author": "Herbert Schildt",
+    "quantity": 5
+  },
+  {
+    "book_name": "Manufacturing Engineering: Theory and Practice",
+    "author": "Peter Norvig",
+    "quantity": 15
+  },
+  {
+    "book_name": "Embedded Systems: Theory and Practice",
+    "author": "James F. Kurose",
+    "quantity": 6
+  },
+  {
+    "book_name": "Machine Learning: System Design",
+    "author": "Andrew Ng",
+    "quantity": 4
+  },
+  {
+    "book_name": "Cyber Security: Theory and Practice",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 14
+  },
+  {
+    "book_name": "Big Data Analytics: Techniques and Methods",
+    "author": "Gilbert Strang",
+    "quantity": 14
+  },
+  {
+    "book_name": "Big Data Analytics: Advanced Topics",
+    "author": "Douglas Comer",
+    "quantity": 8
+  },
+  {
+    "book_name": "Microprocessors: Advanced Topics",
+    "author": "Alfred V. Aho",
+    "quantity": 15
+  },
+  {
+    "book_name": "Linear Algebra: Principles",
+    "author": "John L. Hennessy",
+    "quantity": 15
+  },
+  {
+    "book_name": "Operating Systems: A Modern Approach",
+    "author": "Herbert Schildt",
+    "quantity": 18
+  },
+  {
+    "book_name": "Strength of Materials: Foundations",
+    "author": "Abraham Silberschatz",
+    "quantity": 2
+  },
+  {
+    "book_name": "Manufacturing Engineering: Fundamentals",
+    "author": "Jeffrey Ullman",
+    "quantity": 10
+  },
+  {
+    "book_name": "Operating Systems: Advanced Topics",
+    "author": "Alfred V. Aho",
+    "quantity": 2
+  },
+  {
+    "book_name": "Distributed Systems: Theory and Practice",
+    "author": "James F. Kurose",
+    "quantity": 16
+  },
+  {
+    "book_name": "Algorithms: Essentials",
+    "author": "Yoshua Bengio",
+    "quantity": 4
+  },
+  {
+    "book_name": "Control Systems: Techniques and Methods",
+    "author": "Andrew Ng",
+    "quantity": 13
+  },
+  {
+    "book_name": "Fluid Mechanics: A Modern Approach",
+    "author": "Peter Norvig",
+    "quantity": 8
+  },
+  {
+    "book_name": "Algorithms: Design and Analysis",
+    "author": "Michael Sipser",
+    "quantity": 6
+  },
+  {
+    "book_name": "Manufacturing Engineering: Principles",
+    "author": "David Patterson",
+    "quantity": 10
+  },
+  {
+    "book_name": "Fluid Mechanics: Case Studies",
+    "author": "Yoshua Bengio",
+    "quantity": 1
+  },
+  {
+    "book_name": "Fluid Mechanics: Theory and Practice",
+    "author": "Thomas H. Cormen",
+    "quantity": 12
+  },
+  {
+    "book_name": "Software Engineering: Practical Guide",
+    "author": "Jeffrey Ullman",
+    "quantity": 10
+  },
+  {
+    "book_name": "Fluid Mechanics: Techniques and Methods",
+    "author": "Stuart Russell",
+    "quantity": 9
+  },
+  {
+    "book_name": "Operating Systems: Case Studies",
+    "author": "Keith W. Ross",
+    "quantity": 1
+  },
+  {
+    "book_name": "Digital Signal Processing: Fundamentals",
+    "author": "Michael Sipser",
+    "quantity": 18
+  },
+  {
+    "book_name": "Strength of Materials: Concepts and Applications",
+    "author": "Michael Sipser",
+    "quantity": 2
+  },
+  {
+    "book_name": "Electrical Circuits: Techniques and Methods",
+    "author": "Abraham Silberschatz",
+    "quantity": 2
+  },
+  {
+    "book_name": "Digital Logic Design: Comprehensive Guide",
+    "author": "Stuart Russell",
+    "quantity": 19
+  },
+  {
+    "book_name": "Embedded Systems: Implementation Guide",
+    "author": "Yoshua Bengio",
+    "quantity": 18
+  },
+  {
+    "book_name": "Big Data Analytics: A Modern Approach",
+    "author": "Jeffrey Ullman",
+    "quantity": 14
+  },
+  {
+    "book_name": "Operating Systems: System Design",
+    "author": "Stuart Russell",
+    "quantity": 2
+  },
+  {
+    "book_name": "Machine Learning: Practical Guide",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 1
+  },
+  {
+    "book_name": "Computer Networks: System Design",
+    "author": "Michael Sipser",
+    "quantity": 15
+  },
+  {
+    "book_name": "Thermodynamics: Comprehensive Guide",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 9
+  },
+  {
+    "book_name": "Digital Signal Processing: Principles",
+    "author": "Peter Norvig",
+    "quantity": 17
+  },
+  {
+    "book_name": "Database Systems: Theory and Practice",
+    "author": "Stuart Russell",
+    "quantity": 7
+  },
+  {
+    "book_name": "Digital Logic Design: Core Concepts",
+    "author": "Abraham Silberschatz",
+    "quantity": 16
+  },
+  {
+    "book_name": "Engineering Mechanics: System Design",
+    "author": "Herbert Schildt",
+    "quantity": 20
+  },
+  {
+    "book_name": "Probability and Statistics: Design and Analysis",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 6
+  },
+  {
+    "book_name": "Probability and Statistics: Techniques and Methods",
+    "author": "Douglas Comer",
+    "quantity": 18
+  },
+  {
+    "book_name": "Fluid Mechanics: Concepts and Applications",
+    "author": "James F. Kurose",
+    "quantity": 14
+  },
+  {
+    "book_name": "Cloud Computing: Concepts and Applications",
+    "author": "Thomas H. Cormen",
+    "quantity": 11
+  },
+  {
+    "book_name": "Database Systems: Core Concepts",
+    "author": "Gilbert Strang",
+    "quantity": 4
+  },
+  {
+    "book_name": "Cyber Security: Core Concepts",
+    "author": "James F. Kurose",
+    "quantity": 2
+  },
+  {
+    "book_name": "Thermodynamics: Essentials",
+    "author": "Peter Norvig",
+    "quantity": 10
+  },
+  {
+    "book_name": "Microprocessors: A Modern Approach",
+    "author": "Thomas H. Cormen",
+    "quantity": 2
+  },
+  {
+    "book_name": "Control Systems: Practical Guide",
+    "author": "Keith W. Ross",
+    "quantity": 7
+  },
+  {
+    "book_name": "Algorithms: Core Concepts",
+    "author": "Jeffrey Ullman",
+    "quantity": 14
+  },
+  {
+    "book_name": "Big Data Analytics: Essentials",
+    "author": "Douglas Comer",
+    "quantity": 4
+  },
+  {
+    "book_name": "Machine Learning: Comprehensive Guide",
+    "author": "Thomas H. Cormen",
+    "quantity": 16
+  },
+  {
+    "book_name": "Cloud Computing: Core Concepts",
+    "author": "Stuart Russell",
+    "quantity": 20
+  },
+  {
+    "book_name": "Power Systems: Techniques and Methods",
+    "author": "Ian Goodfellow",
+    "quantity": 3
+  },
+  {
+    "book_name": "Algorithms: Techniques and Methods",
+    "author": "Bjarne Stroustrup",
+    "quantity": 13
+  },
+  {
+    "book_name": "Artificial Intelligence: Concepts and Applications",
+    "author": "Gilbert Strang",
+    "quantity": 10
+  },
+  {
+    "book_name": "Power Systems: Essentials",
+    "author": "Ian Goodfellow",
+    "quantity": 6
+  },
+  {
+    "book_name": "Operating Systems: Practical Guide",
+    "author": "Bjarne Stroustrup",
+    "quantity": 10
+  },
+  {
+    "book_name": "Data Structures: Fundamentals",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 19
+  },
+  {
+    "book_name": "Strength of Materials: Fundamentals",
+    "author": "Michael Sipser",
+    "quantity": 8
+  },
+  {
+    "book_name": "Thermodynamics: Theory and Practice",
+    "author": "Bjarne Stroustrup",
+    "quantity": 12
+  },
+  {
+    "book_name": "Operating Systems: Essentials",
+    "author": "Gilbert Strang",
+    "quantity": 17
+  },
+  {
+    "book_name": "Distributed Systems: Techniques and Methods",
+    "author": "John L. Hennessy",
+    "quantity": 4
+  },
+  {
+    "book_name": "Theory of Computation: Techniques and Methods",
+    "author": "Herbert Schildt",
+    "quantity": 15
+  },
+  {
+    "book_name": "Theory of Computation: Design and Analysis",
+    "author": "Gilbert Strang",
+    "quantity": 11
+  },
+  {
+    "book_name": "Engineering Mechanics: Principles",
+    "author": "Gilbert Strang",
+    "quantity": 19
+  },
+  {
+    "book_name": "Electrical Circuits: Practical Guide",
+    "author": "James F. Kurose",
+    "quantity": 19
+  },
+  {
+    "book_name": "Cyber Security: System Design",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 2
+  },
+  {
+    "book_name": "Probability and Statistics: Fundamentals",
+    "author": "Michael Sipser",
+    "quantity": 16
+  },
+  {
+    "book_name": "Database Systems: Comprehensive Guide",
+    "author": "Andrew Ng",
+    "quantity": 10
+  },
+  {
+    "book_name": "Power Systems: Case Studies",
+    "author": "Gilbert Strang",
+    "quantity": 7
+  },
+  {
+    "book_name": "Software Engineering: Comprehensive Guide",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 20
+  },
+  {
+    "book_name": "Artificial Intelligence: Principles",
+    "author": "Yoshua Bengio",
+    "quantity": 3
+  },
+  {
+    "book_name": "Machine Learning: Principles",
+    "author": "Michael Sipser",
+    "quantity": 11
+  },
+  {
+    "book_name": "Digital Signal Processing: Theory and Practice",
+    "author": "Michael Sipser",
+    "quantity": 14
+  },
+  {
+    "book_name": "Database Systems: Advanced Topics",
+    "author": "Yoshua Bengio",
+    "quantity": 3
+  },
+  {
+    "book_name": "Data Structures: Essentials",
+    "author": "Alfred V. Aho",
+    "quantity": 14
+  },
+  {
+    "book_name": "Discrete Mathematics: Principles",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 20
+  },
+  {
+    "book_name": "Data Structures: A Modern Approach",
+    "author": "Alfred V. Aho",
+    "quantity": 14
+  },
+  {
+    "book_name": "Operating Systems: Principles",
+    "author": "Bjarne Stroustrup",
+    "quantity": 14
+  },
+  {
+    "book_name": "Computer Architecture: Case Studies",
+    "author": "David Patterson",
+    "quantity": 6
+  },
+  {
+    "book_name": "Embedded Systems: An Introduction",
+    "author": "Herbert Schildt",
+    "quantity": 8
+  },
+  {
+    "book_name": "Fluid Mechanics: Core Concepts",
+    "author": "Herbert Schildt",
+    "quantity": 20
+  },
+  {
+    "book_name": "Computer Networks: Essentials",
+    "author": "Douglas Comer",
+    "quantity": 20
+  },
+  {
+    "book_name": "Cloud Computing: A Modern Approach",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 5
+  },
+  {
+    "book_name": "Distributed Systems: An Introduction",
+    "author": "Douglas Comer",
+    "quantity": 9
+  },
+  {
+    "book_name": "Operating Systems: Techniques and Methods",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 11
+  },
+  {
+    "book_name": "Computer Networks: Theory and Practice",
+    "author": "Thomas H. Cormen",
+    "quantity": 14
+  },
+  {
+    "book_name": "Database Systems: A Modern Approach",
+    "author": "Ian Goodfellow",
+    "quantity": 6
+  },
+  {
+    "book_name": "Digital Signal Processing: Techniques and Methods",
+    "author": "Yoshua Bengio",
+    "quantity": 18
+  },
+  {
+    "book_name": "Embedded Systems: Concepts and Applications",
+    "author": "Keith W. Ross",
+    "quantity": 20
+  },
+  {
+    "book_name": "Microprocessors: Core Concepts",
+    "author": "Douglas Comer",
+    "quantity": 16
+  },
+  {
+    "book_name": "Digital Logic Design: Principles",
+    "author": "Bjarne Stroustrup",
+    "quantity": 11
+  },
+  {
+    "book_name": "Linear Algebra: Case Studies",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 1
+  },
+  {
+    "book_name": "Computer Networks: Comprehensive Guide",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 4
+  },
+  {
+    "book_name": "Artificial Intelligence: Implementation Guide",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 12
+  },
+  {
+    "book_name": "Compiler Design: System Design",
+    "author": "Andrew Ng",
+    "quantity": 8
+  },
+  {
+    "book_name": "Database Systems: Design and Analysis",
+    "author": "Douglas Comer",
+    "quantity": 17
+  },
+  {
+    "book_name": "Microprocessors: Comprehensive Guide",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 3
+  },
+  {
+    "book_name": "Distributed Systems: Essentials",
+    "author": "Keith W. Ross",
+    "quantity": 20
+  },
+  {
+    "book_name": "Linear Algebra: Implementation Guide",
+    "author": "Alfred V. Aho",
+    "quantity": 13
+  },
+  {
+    "book_name": "Operating Systems: An Introduction",
+    "author": "Jeffrey Ullman",
+    "quantity": 9
+  },
+  {
+    "book_name": "Fluid Mechanics: Advanced Topics",
+    "author": "Michael Sipser",
+    "quantity": 8
+  },
+  {
+    "book_name": "Probability and Statistics: System Design",
+    "author": "Gilbert Strang",
+    "quantity": 3
+  },
+  {
+    "book_name": "Thermodynamics: Practical Guide",
+    "author": "Michael Sipser",
+    "quantity": 11
+  },
+  {
+    "book_name": "Manufacturing Engineering: Concepts and Applications",
+    "author": "Bjarne Stroustrup",
+    "quantity": 14
+  },
+  {
+    "book_name": "Power Systems: A Modern Approach",
+    "author": "E. Balagurusamy",
+    "quantity": 18
+  },
+  {
+    "book_name": "Big Data Analytics: System Design",
+    "author": "David Patterson",
+    "quantity": 4
+  },
+  {
+    "book_name": "Computer Architecture: Comprehensive Guide",
+    "author": "Peter Norvig",
+    "quantity": 5
+  },
+  {
+    "book_name": "Engineering Mechanics: Case Studies",
+    "author": "Ian Goodfellow",
+    "quantity": 8
+  },
+  {
+    "book_name": "Cloud Computing: Advanced Topics",
+    "author": "Jeffrey Ullman",
+    "quantity": 15
+  },
+  {
+    "book_name": "Computer Networks: Fundamentals",
+    "author": "Michael Sipser",
+    "quantity": 5
+  },
+  {
+    "book_name": "Cyber Security: Comprehensive Guide",
+    "author": "Michael Sipser",
+    "quantity": 13
+  },
+  {
+    "book_name": "Discrete Mathematics: Theory and Practice",
+    "author": "Ian Goodfellow",
+    "quantity": 9
+  },
+  {
+    "book_name": "Machine Learning: Fundamentals",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 13
+  },
+  {
+    "book_name": "Big Data Analytics: Principles",
+    "author": "Herbert Schildt",
+    "quantity": 17
+  },
+  {
+    "book_name": "Manufacturing Engineering: Essentials",
+    "author": "Abraham Silberschatz",
+    "quantity": 1
+  },
+  {
+    "book_name": "Power Systems: Theory and Practice",
+    "author": "David Patterson",
+    "quantity": 17
+  },
+  {
+    "book_name": "Engineering Mechanics: Comprehensive Guide",
+    "author": "James F. Kurose",
+    "quantity": 3
+  },
+  {
+    "book_name": "Theory of Computation: Implementation Guide",
+    "author": "Douglas Comer",
+    "quantity": 6
+  },
+  {
+    "book_name": "Software Engineering: Advanced Topics",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 9
+  },
+  {
+    "book_name": "Control Systems: Advanced Topics",
+    "author": "Andrew Ng",
+    "quantity": 9
+  },
+  {
+    "book_name": "Electrical Circuits: Foundations",
+    "author": "Ian Goodfellow",
+    "quantity": 10
+  },
+  {
+    "book_name": "Algorithms: Case Studies",
+    "author": "Yoshua Bengio",
+    "quantity": 11
+  },
+  {
+    "book_name": "Cloud Computing: Fundamentals",
+    "author": "Stuart Russell",
+    "quantity": 12
+  },
+  {
+    "book_name": "Digital Logic Design: Case Studies",
+    "author": "Stuart Russell",
+    "quantity": 6
+  },
+  {
+    "book_name": "Control Systems: Theory and Practice",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 8
+  },
+  {
+    "book_name": "Software Engineering: Foundations",
+    "author": "Andrew Ng",
+    "quantity": 20
+  },
+  {
+    "book_name": "Computer Architecture: System Design",
+    "author": "Abraham Silberschatz",
+    "quantity": 12
+  },
+  {
+    "book_name": "Computer Networks: Foundations",
+    "author": "E. Balagurusamy",
+    "quantity": 4
+  },
+  {
+    "book_name": "Power Systems: An Introduction",
+    "author": "Abraham Silberschatz",
+    "quantity": 18
+  },
+  {
+    "book_name": "Embedded Systems: Fundamentals",
+    "author": "Gilbert Strang",
+    "quantity": 16
+  },
+  {
+    "book_name": "Computer Architecture: Principles",
+    "author": "E. Balagurusamy",
+    "quantity": 6
+  },
+  {
+    "book_name": "Fluid Mechanics: Fundamentals",
+    "author": "John L. Hennessy",
+    "quantity": 6
+  },
+  {
+    "book_name": "Machine Learning: Advanced Topics",
+    "author": "Yoshua Bengio",
+    "quantity": 3
+  },
+  {
+    "book_name": "Strength of Materials: Practical Guide",
+    "author": "Keith W. Ross",
+    "quantity": 17
+  },
+  {
+    "book_name": "Discrete Mathematics: Implementation Guide",
+    "author": "Michael Sipser",
+    "quantity": 9
+  },
+  {
+    "book_name": "Fluid Mechanics: System Design",
+    "author": "Gilbert Strang",
+    "quantity": 11
+  },
+  {
+    "book_name": "Engineering Mechanics: Concepts and Applications",
+    "author": "Yoshua Bengio",
+    "quantity": 1
+  },
+  {
+    "book_name": "Control Systems: An Introduction",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 20
+  },
+  {
+    "book_name": "Compiler Design: Case Studies",
+    "author": "David Patterson",
+    "quantity": 8
+  },
+  {
+    "book_name": "Strength of Materials: Techniques and Methods",
+    "author": "Abraham Silberschatz",
+    "quantity": 8
+  },
+  {
+    "book_name": "Cloud Computing: Foundations",
+    "author": "Andrew Ng",
+    "quantity": 18
+  },
+  {
+    "book_name": "Strength of Materials: An Introduction",
+    "author": "Ian Goodfellow",
+    "quantity": 6
+  },
+  {
+    "book_name": "Cyber Security: Essentials",
+    "author": "Michael Sipser",
+    "quantity": 20
+  },
+  {
+    "book_name": "Probability and Statistics: Core Concepts",
+    "author": "Peter Norvig",
+    "quantity": 6
+  },
+  {
+    "book_name": "Manufacturing Engineering: Techniques and Methods",
+    "author": "Alfred V. Aho",
+    "quantity": 6
+  },
+  {
+    "book_name": "Discrete Mathematics: Fundamentals",
+    "author": "Michael Sipser",
+    "quantity": 20
+  },
+  {
+    "book_name": "Thermodynamics: Principles",
+    "author": "Yoshua Bengio",
+    "quantity": 18
+  },
+  {
+    "book_name": "Cloud Computing: Case Studies",
+    "author": "Andrew Ng",
+    "quantity": 17
+  },
+  {
+    "book_name": "Cloud Computing: Techniques and Methods",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 14
+  },
+  {
+    "book_name": "Strength of Materials: Comprehensive Guide",
+    "author": "Michael Sipser",
+    "quantity": 5
+  },
+  {
+    "book_name": "Electrical Circuits: Comprehensive Guide",
+    "author": "E. Balagurusamy",
+    "quantity": 14
+  },
+  {
+    "book_name": "Embedded Systems: Techniques and Methods",
+    "author": "Bjarne Stroustrup",
+    "quantity": 12
+  },
+  {
+    "book_name": "Power Systems: Principles",
+    "author": "Ian Goodfellow",
+    "quantity": 8
+  },
+  {
+    "book_name": "Data Structures: Implementation Guide",
+    "author": "Gilbert Strang",
+    "quantity": 6
+  },
+  {
+    "book_name": "Digital Logic Design: Techniques and Methods",
+    "author": "Yoshua Bengio",
+    "quantity": 16
+  },
+  {
+    "book_name": "Computer Architecture: Core Concepts",
+    "author": "Jeffrey Ullman",
+    "quantity": 6
+  },
+  {
+    "book_name": "Control Systems: A Modern Approach",
+    "author": "Michael Sipser",
+    "quantity": 12
+  },
+  {
+    "book_name": "Software Engineering: A Modern Approach",
+    "author": "E. Balagurusamy",
+    "quantity": 2
+  },
+  {
+    "book_name": "Computer Networks: Principles",
+    "author": "Peter Norvig",
+    "quantity": 9
+  },
+  {
+    "book_name": "Linear Algebra: A Modern Approach",
+    "author": "Abraham Silberschatz",
+    "quantity": 2
+  },
+  {
+    "book_name": "Probability and Statistics: Implementation Guide",
+    "author": "John L. Hennessy",
+    "quantity": 9
+  },
+  {
+    "book_name": "Linear Algebra: Comprehensive Guide",
+    "author": "Douglas Comer",
+    "quantity": 5
+  },
+  {
+    "book_name": "Distributed Systems: Foundations",
+    "author": "Bjarne Stroustrup",
+    "quantity": 10
+  },
+  {
+    "book_name": "Big Data Analytics: Case Studies",
+    "author": "Andrew Ng",
+    "quantity": 6
+  },
+  {
+    "book_name": "Data Structures: Comprehensive Guide",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 5
+  },
+  {
+    "book_name": "Algorithms: Fundamentals",
+    "author": "Michael Sipser",
+    "quantity": 2
+  },
+  {
+    "book_name": "Data Structures: An Introduction",
+    "author": "Thomas H. Cormen",
+    "quantity": 19
+  },
+  {
+    "book_name": "Microprocessors: Foundations",
+    "author": "Michael Sipser",
+    "quantity": 15
+  },
+  {
+    "book_name": "Power Systems: Practical Guide",
+    "author": "Herbert Schildt",
+    "quantity": 6
+  },
+  {
+    "book_name": "Operating Systems: Implementation Guide",
+    "author": "Stuart Russell",
+    "quantity": 13
+  },
+  {
+    "book_name": "Fluid Mechanics: Implementation Guide",
+    "author": "Herbert Schildt",
+    "quantity": 16
+  },
+  {
+    "book_name": "Software Engineering: Core Concepts",
+    "author": "Herbert Schildt",
+    "quantity": 6
+  },
+  {
+    "book_name": "Digital Signal Processing: An Introduction",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 13
+  },
+  {
+    "book_name": "Software Engineering: Case Studies",
+    "author": "Jeffrey Ullman",
+    "quantity": 12
+  },
+  {
+    "book_name": "Probability and Statistics: Concepts and Applications",
+    "author": "Ian Goodfellow",
+    "quantity": 18
+  },
+  {
+    "book_name": "Database Systems: Fundamentals",
+    "author": "Gilbert Strang",
+    "quantity": 11
+  },
+  {
+    "book_name": "Computer Architecture: Practical Guide",
+    "author": "Ian Goodfellow",
+    "quantity": 2
+  },
+  {
+    "book_name": "Compiler Design: Implementation Guide",
+    "author": "David Patterson",
+    "quantity": 7
+  },
+  {
+    "book_name": "Compiler Design: Comprehensive Guide",
+    "author": "Alfred V. Aho",
+    "quantity": 7
+  },
+  {
+    "book_name": "Engineering Mechanics: Implementation Guide",
+    "author": "Peter Norvig",
+    "quantity": 12
+  },
+  {
+    "book_name": "Embedded Systems: Case Studies",
+    "author": "Abraham Silberschatz",
+    "quantity": 15
+  },
+  {
+    "book_name": "Distributed Systems: System Design",
+    "author": "David Patterson",
+    "quantity": 14
+  },
+  {
+    "book_name": "Compiler Design: Core Concepts",
+    "author": "Andrew Ng",
+    "quantity": 13
+  },
+  {
+    "book_name": "Cloud Computing: Comprehensive Guide",
+    "author": "Stuart Russell",
+    "quantity": 15
+  },
+  {
+    "book_name": "Embedded Systems: Core Concepts",
+    "author": "Keith W. Ross",
+    "quantity": 18
+  },
+  {
+    "book_name": "Compiler Design: A Modern Approach",
+    "author": "James F. Kurose",
+    "quantity": 4
+  },
+  {
+    "book_name": "Operating Systems: Comprehensive Guide",
+    "author": "James F. Kurose",
+    "quantity": 7
+  },
+  {
+    "book_name": "Linear Algebra: Concepts and Applications",
+    "author": "Abraham Silberschatz",
+    "quantity": 8
+  },
+  {
+    "book_name": "Machine Learning: A Modern Approach",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 6
+  },
+  {
+    "book_name": "Digital Signal Processing: Advanced Topics",
+    "author": "Gilbert Strang",
+    "quantity": 20
+  },
+  {
+    "book_name": "Algorithms: An Introduction",
+    "author": "Abraham Silberschatz",
+    "quantity": 12
+  },
+  {
+    "book_name": "Distributed Systems: A Modern Approach",
+    "author": "Abraham Silberschatz",
+    "quantity": 1
+  },
+  {
+    "book_name": "Thermodynamics: Techniques and Methods",
+    "author": "Keith W. Ross",
+    "quantity": 6
+  },
+  {
+    "book_name": "Cloud Computing: Implementation Guide",
+    "author": "Thomas H. Cormen",
+    "quantity": 12
+  },
+  {
+    "book_name": "Cloud Computing: Practical Guide",
+    "author": "Douglas Comer",
+    "quantity": 17
+  },
+  {
+    "book_name": "Microprocessors: Case Studies",
+    "author": "Jeffrey Ullman",
+    "quantity": 8
+  },
+  {
+    "book_name": "Control Systems: Comprehensive Guide",
+    "author": "Gilbert Strang",
+    "quantity": 19
+  },
+  {
+    "book_name": "Cyber Security: A Modern Approach",
+    "author": "Douglas Comer",
+    "quantity": 8
+  },
+  {
+    "book_name": "Theory of Computation: Principles",
+    "author": "Herbert Schildt",
+    "quantity": 20
+  },
+  {
+    "book_name": "Linear Algebra: Theory and Practice",
+    "author": "Abraham Silberschatz",
+    "quantity": 9
+  },
+  {
+    "book_name": "Digital Logic Design: Fundamentals",
+    "author": "Herbert Schildt",
+    "quantity": 13
+  },
+  {
+    "book_name": "Digital Signal Processing: Foundations",
+    "author": "Herbert Schildt",
+    "quantity": 3
+  },
+  {
+    "book_name": "Big Data Analytics: Theory and Practice",
+    "author": "John L. Hennessy",
+    "quantity": 18
+  },
+  {
+    "book_name": "Big Data Analytics: Concepts and Applications",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 14
+  },
+  {
+    "book_name": "Digital Logic Design: Implementation Guide",
+    "author": "Ian Goodfellow",
+    "quantity": 17
+  },
+  {
+    "book_name": "Computer Architecture: Implementation Guide",
+    "author": "James F. Kurose",
+    "quantity": 18
+  },
+  {
+    "book_name": "Linear Algebra: Design and Analysis",
+    "author": "Andrew Ng",
+    "quantity": 19
+  },
+  {
+    "book_name": "Artificial Intelligence: Fundamentals",
+    "author": "Stuart Russell",
+    "quantity": 10
+  },
+  {
+    "book_name": "Linear Algebra: Advanced Topics",
+    "author": "Alfred V. Aho",
+    "quantity": 14
+  },
+  {
+    "book_name": "Electrical Circuits: Case Studies",
+    "author": "Peter Norvig",
+    "quantity": 20
+  },
+  {
+    "book_name": "Power Systems: Design and Analysis",
+    "author": "Thomas H. Cormen",
+    "quantity": 11
+  },
+  {
+    "book_name": "Distributed Systems: Case Studies",
+    "author": "Herbert Schildt",
+    "quantity": 20
+  },
+  {
+    "book_name": "Cyber Security: Fundamentals",
+    "author": "Douglas Comer",
+    "quantity": 14
+  },
+  {
+    "book_name": "Linear Algebra: Practical Guide",
+    "author": "Abraham Silberschatz",
+    "quantity": 9
+  },
+  {
+    "book_name": "Theory of Computation: An Introduction",
+    "author": "Bjarne Stroustrup",
+    "quantity": 9
+  },
+  {
+    "book_name": "Control Systems: Concepts and Applications",
+    "author": "Andrew Ng",
+    "quantity": 15
+  },
+  {
+    "book_name": "Linear Algebra: Essentials",
+    "author": "Gilbert Strang",
+    "quantity": 18
+  },
+  {
+    "book_name": "Probability and Statistics: Foundations",
+    "author": "Bjarne Stroustrup",
+    "quantity": 2
+  },
+  {
+    "book_name": "Data Structures: Design and Analysis",
+    "author": "Peter Norvig",
+    "quantity": 11
+  },
+  {
+    "book_name": "Probability and Statistics: Practical Guide",
+    "author": "James F. Kurose",
+    "quantity": 18
+  },
+  {
+    "book_name": "Digital Logic Design: Essentials",
+    "author": "Bjarne Stroustrup",
+    "quantity": 7
+  },
+  {
+    "book_name": "Thermodynamics: A Modern Approach",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 20
+  },
+  {
+    "book_name": "Algorithms: Implementation Guide",
+    "author": "Thomas H. Cormen",
+    "quantity": 14
+  },
+  {
+    "book_name": "Computer Networks: A Modern Approach",
+    "author": "Michael Sipser",
+    "quantity": 4
+  },
+  {
+    "book_name": "Discrete Mathematics: Comprehensive Guide",
+    "author": "Alfred V. Aho",
+    "quantity": 6
+  },
+  {
+    "book_name": "Engineering Mechanics: Theory and Practice",
+    "author": "John L. Hennessy",
+    "quantity": 3
+  },
+  {
+    "book_name": "Computer Networks: Core Concepts",
+    "author": "Yoshua Bengio",
+    "quantity": 5
+  },
+  {
+    "book_name": "Distributed Systems: Practical Guide",
+    "author": "Jeffrey Ullman",
+    "quantity": 9
+  },
+  {
+    "book_name": "Electrical Circuits: A Modern Approach",
+    "author": "Douglas Comer",
+    "quantity": 4
+  },
+  {
+    "book_name": "Compiler Design: Design and Analysis",
+    "author": "Yoshua Bengio",
+    "quantity": 20
+  },
+  {
+    "book_name": "Strength of Materials: Implementation Guide",
+    "author": "Thomas H. Cormen",
+    "quantity": 6
+  },
+  {
+    "book_name": "Microprocessors: Essentials",
+    "author": "Herbert Schildt",
+    "quantity": 13
+  },
+  {
+    "book_name": "Computer Architecture: Foundations",
+    "author": "Ian Goodfellow",
+    "quantity": 5
+  },
+  {
+    "book_name": "Machine Learning: Techniques and Methods",
+    "author": "E. Balagurusamy",
+    "quantity": 9
+  },
+  {
+    "book_name": "Thermodynamics: Foundations",
+    "author": "Abraham Silberschatz",
+    "quantity": 19
+  },
+  {
+    "book_name": "Database Systems: Foundations",
+    "author": "John L. Hennessy",
+    "quantity": 3
+  },
+  {
+    "book_name": "Computer Architecture: Advanced Topics",
+    "author": "Bjarne Stroustrup",
+    "quantity": 5
+  },
+  {
+    "book_name": "Linear Algebra: Core Concepts",
+    "author": "Stuart Russell",
+    "quantity": 7
+  },
+  {
+    "book_name": "Algorithms: Concepts and Applications",
+    "author": "Andrew Ng",
+    "quantity": 11
+  },
+  {
+    "book_name": "Database Systems: Essentials",
+    "author": "Stuart Russell",
+    "quantity": 11
+  },
+  {
+    "book_name": "Cloud Computing: Principles",
+    "author": "John L. Hennessy",
+    "quantity": 9
+  },
+  {
+    "book_name": "Operating Systems: Core Concepts",
+    "author": "Yoshua Bengio",
+    "quantity": 14
+  },
+  {
+    "book_name": "Digital Logic Design: An Introduction",
+    "author": "Herbert Schildt",
+    "quantity": 10
+  },
+  {
+    "book_name": "Artificial Intelligence: Advanced Topics",
+    "author": "E. Balagurusamy",
+    "quantity": 11
+  },
+  {
+    "book_name": "Power Systems: Foundations",
+    "author": "Thomas H. Cormen",
+    "quantity": 10
+  },
+  {
+    "book_name": "Software Engineering: Fundamentals",
+    "author": "Douglas Comer",
+    "quantity": 19
+  },
+  {
+    "book_name": "Machine Learning: Essentials",
+    "author": "Peter Norvig",
+    "quantity": 17
+  },
+  {
+    "book_name": "Algorithms: Comprehensive Guide",
+    "author": "Herbert Schildt",
+    "quantity": 4
+  },
+  {
+    "book_name": "Power Systems: System Design",
+    "author": "John L. Hennessy",
+    "quantity": 6
+  },
+  {
+    "book_name": "Data Structures: Theory and Practice",
+    "author": "Michael Sipser",
+    "quantity": 18
+  },
+  {
+    "book_name": "Probability and Statistics: Theory and Practice",
+    "author": "Peter Norvig",
+    "quantity": 14
+  },
+  {
+    "book_name": "Computer Networks: Advanced Topics",
+    "author": "Michael Sipser",
+    "quantity": 12
+  },
+  {
+    "book_name": "Engineering Mechanics: Design and Analysis",
+    "author": "Gilbert Strang",
+    "quantity": 11
+  },
+  {
+    "book_name": "Big Data Analytics: Design and Analysis",
+    "author": "E. Balagurusamy",
+    "quantity": 14
+  },
+  {
+    "book_name": "Discrete Mathematics: Foundations",
+    "author": "Ian Goodfellow",
+    "quantity": 19
+  },
+  {
+    "book_name": "Discrete Mathematics: Practical Guide",
+    "author": "Jeffrey Ullman",
+    "quantity": 1
+  },
+  {
+    "book_name": "Computer Architecture: Essentials",
+    "author": "Herbert Schildt",
+    "quantity": 7
+  },
+  {
+    "book_name": "Embedded Systems: Practical Guide",
+    "author": "Alfred V. Aho",
+    "quantity": 16
+  },
+  {
+    "book_name": "Control Systems: Principles",
+    "author": "Peter Norvig",
+    "quantity": 14
+  },
+  {
+    "book_name": "Algorithms: System Design",
+    "author": "Bjarne Stroustrup",
+    "quantity": 18
+  },
+  {
+    "book_name": "Big Data Analytics: Core Concepts",
+    "author": "Peter Norvig",
+    "quantity": 10
+  },
+  {
+    "book_name": "Database Systems: Implementation Guide",
+    "author": "Stuart Russell",
+    "quantity": 20
+  },
+  {
+    "book_name": "Digital Signal Processing: Comprehensive Guide",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 11
+  },
+  {
+    "book_name": "Cloud Computing: Essentials",
+    "author": "Gilbert Strang",
+    "quantity": 4
+  },
+  {
+    "book_name": "Algorithms: A Modern Approach",
+    "author": "Gilbert Strang",
+    "quantity": 4
+  },
+  {
+    "book_name": "Theory of Computation: Case Studies",
+    "author": "Yoshua Bengio",
+    "quantity": 19
+  },
+  {
+    "book_name": "Strength of Materials: Essentials",
+    "author": "Keith W. Ross",
+    "quantity": 7
+  },
+  {
+    "book_name": "Engineering Mechanics: An Introduction",
+    "author": "Gilbert Strang",
+    "quantity": 3
+  },
+  {
+    "book_name": "Cyber Security: Techniques and Methods",
+    "author": "Jeffrey Ullman",
+    "quantity": 3
+  },
+  {
+    "book_name": "Compiler Design: Practical Guide",
+    "author": "Jeffrey Ullman",
+    "quantity": 2
+  },
+  {
+    "book_name": "Control Systems: Fundamentals",
+    "author": "Herbert Schildt",
+    "quantity": 14
+  },
+  {
+    "book_name": "Power Systems: Concepts and Applications",
+    "author": "Ian Goodfellow",
+    "quantity": 15
+  },
+  {
+    "book_name": "Artificial Intelligence: Comprehensive Guide",
+    "author": "Peter Norvig",
+    "quantity": 18
+  },
+  {
+    "book_name": "Artificial Intelligence: Essentials",
+    "author": "James F. Kurose",
+    "quantity": 15
+  },
+  {
+    "book_name": "Artificial Intelligence: Design and Analysis",
+    "author": "David Patterson",
+    "quantity": 3
+  },
+  {
+    "book_name": "Microprocessors: Techniques and Methods",
+    "author": "Stuart Russell",
+    "quantity": 8
+  },
+  {
+    "book_name": "Manufacturing Engineering: Comprehensive Guide",
+    "author": "David Patterson",
+    "quantity": 20
+  },
+  {
+    "book_name": "Electrical Circuits: Advanced Topics",
+    "author": "Andrew Ng",
+    "quantity": 1
+  },
+  {
+    "book_name": "Digital Signal Processing: Essentials",
+    "author": "Michael Sipser",
+    "quantity": 10
+  },
+  {
+    "book_name": "Big Data Analytics: Practical Guide",
+    "author": "Michael Sipser",
+    "quantity": 4
+  },
+  {
+    "book_name": "Thermodynamics: Core Concepts",
+    "author": "Stuart Russell",
+    "quantity": 9
+  },
+  {
+    "book_name": "Operating Systems: Foundations",
+    "author": "Andrew Ng",
+    "quantity": 10
+  },
+  {
+    "book_name": "Database Systems: Techniques and Methods",
+    "author": "Keith W. Ross",
+    "quantity": 14
+  },
+  {
+    "book_name": "Theory of Computation: Concepts and Applications",
+    "author": "Ian Goodfellow",
+    "quantity": 12
+  },
+  {
+    "book_name": "Database Systems: An Introduction",
+    "author": "Bjarne Stroustrup",
+    "quantity": 9
+  },
+  {
+    "book_name": "Software Engineering: Principles",
+    "author": "Thomas H. Cormen",
+    "quantity": 14
+  },
+  {
+    "book_name": "Discrete Mathematics: Essentials",
+    "author": "Herbert Schildt",
+    "quantity": 19
+  },
+  {
+    "book_name": "Big Data Analytics: Implementation Guide",
+    "author": "David Patterson",
+    "quantity": 8
+  },
+  {
+    "book_name": "Algorithms: Foundations",
+    "author": "Bjarne Stroustrup",
+    "quantity": 16
+  },
+  {
+    "book_name": "Fluid Mechanics: Design and Analysis",
+    "author": "Ian Goodfellow",
+    "quantity": 18
+  },
+  {
+    "book_name": "Embedded Systems: Design and Analysis",
+    "author": "Stuart Russell",
+    "quantity": 5
+  },
+  {
+    "book_name": "Manufacturing Engineering: Core Concepts",
+    "author": "E. Balagurusamy",
+    "quantity": 12
+  },
+  {
+    "book_name": "Software Engineering: Theory and Practice",
+    "author": "James F. Kurose",
+    "quantity": 11
+  },
+  {
+    "book_name": "Fluid Mechanics: An Introduction",
+    "author": "Behrouz A. Forouzan",
+    "quantity": 8
+  },
+  {
+    "book_name": "Fluid Mechanics: Essentials",
+    "author": "Andrew S. Tanenbaum",
+    "quantity": 9
+  },
+  {
+    "book_name": "Strength of Materials: A Modern Approach",
+    "author": "Michael Sipser",
+    "quantity": 14
+  }
+]

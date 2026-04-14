@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Book 2 (Muted Orange) - Slightly tilted -->
+    <group
+        android:pivotX="100"
+        android:pivotY="130"
+        android:rotation="-2">
+        <path
+            android:fillColor="@color/muted_orange"
+            android:pathData="M48,120 L152,120 L152,138 L48,138 Z" />
+        <!-- Ribbon/Bookmark -->
+        <path
+            android:fillColor="@color/red"
+            android:pathData="M130,138 L135,138 L135,148 L132.5,145 L130,148 Z" />
+    </group>
+</vector>

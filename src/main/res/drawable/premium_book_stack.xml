@@ -1,0 +1,69 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Shadow under the stack -->
+    <path
+        android:fillColor="@color/shadow_color"
+        android:pathData="M50,165 Q100,175 150,165 Q100,155 50,165" />
+
+    <!-- Book 1 (Bottom - Terracotta) -->
+    <path
+        android:fillColor="@color/terracotta"
+        android:pathData="M45,140 L155,140 L155,160 L45,160 Z" />
+    <path
+        android:fillColor="#CD5C5C"
+        android:pathData="M45,140 L50,140 L50,160 L45,160 Z" />
+
+    <!-- Book 2 (Muted Orange) - Slightly tilted -->
+    <group
+        android:pivotX="100"
+        android:pivotY="130"
+        android:rotation="-2">
+        <path
+            android:fillColor="@color/muted_orange"
+            android:pathData="M48,120 L152,120 L152,138 L48,138 Z" />
+        <!-- Ribbon/Bookmark -->
+        <path
+            android:fillColor="@color/red"
+            android:pathData="M130,138 L135,138 L135,148 L132.5,145 L130,148 Z" />
+    </group>
+
+    <!-- Book 3 (Cream/White) - Slightly tilted opposite -->
+    <group
+        android:pivotX="100"
+        android:pivotY="110"
+        android:rotation="3">
+        <path
+            android:fillColor="@color/cream"
+            android:pathData="M50,102 L150,102 L150,118 L50,118 Z" />
+    </group>
+
+    <!-- Book 4 (Top - Brown) -->
+    <path
+        android:fillColor="@color/book_brown"
+        android:pathData="M55,85 L145,85 L145,100 L55,100 Z" />
+
+    <!-- Tea Cup on top -->
+    <group
+        android:translateX="85"
+        android:translateY="65">
+        <!-- Cup Body -->
+        <path
+            android:fillColor="@color/tea_cup"
+            android:pathData="M5,0 L25,0 L22,18 L8,18 Z" />
+        <!-- Handle -->
+        <path
+            android:strokeColor="@color/tea_cup"
+            android:strokeWidth="2"
+            android:pathData="M25,5 C32,5 32,13 25,13" />
+        <!-- Steam (Subtle details) -->
+        <path
+            android:strokeColor="#80FFFFFF"
+            android:strokeWidth="1"
+            android:pathData="M10,-5 Q12,-10 10,-15 M15,-3 Q17,-8 15,-13" />
+    </group>
+
+</vector>

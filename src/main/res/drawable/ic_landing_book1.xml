@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Shadow under the stack -->
+    <path
+        android:fillColor="@color/shadow_color"
+        android:pathData="M50,165 Q100,175 150,165 Q100,155 50,165" />
+    <!-- Book 1 (Bottom - Terracotta) -->
+    <path
+        android:fillColor="@color/terracotta"
+        android:pathData="M45,140 L155,140 L155,160 L45,160 Z" />
+    <path
+        android:fillColor="#CD5C5C"
+        android:pathData="M45,140 L50,140 L50,160 L45,160 Z" />
+</vector>

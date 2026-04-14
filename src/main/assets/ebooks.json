@@ -1,0 +1,198 @@
+[
+  {
+    "ebook_name": "Structure and Interpretation of Computer Programs",
+    "redirect_link": "https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book.html"
+  },
+  {
+    "ebook_name": "Operating Systems: Three Easy Pieces",
+    "redirect_link": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+  },
+  {
+    "ebook_name": "Think Python",
+    "redirect_link": "https://greenteapress.com/thinkpython2/html/index.html"
+  },
+  {
+    "ebook_name": "Automate the Boring Stuff with Python",
+    "redirect_link": "https://automatetheboringstuff.com/"
+  },
+  {
+    "ebook_name": "Dive Into Python 3",
+    "redirect_link": "https://diveintopython3.net/"
+  },
+  {
+    "ebook_name": "Eloquent JavaScript",
+    "redirect_link": "https://eloquentjavascript.net/"
+  },
+  {
+    "ebook_name": "You Don't Know JS (Book Series)",
+    "redirect_link": "https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/README.md"
+  },
+  {
+    "ebook_name": "Artificial Intelligence: Foundations of Computational Agents",
+    "redirect_link": "https://artint.info/2e/html/ArtInt2e.html"
+  },
+  {
+    "ebook_name": "Deep Learning Book",
+    "redirect_link": "https://www.deeplearningbook.org/"
+  },
+  {
+    "ebook_name": "Neural Networks and Deep Learning",
+    "redirect_link": "http://neuralnetworksanddeeplearning.com/"
+  },
+  {
+    "ebook_name": "Computer Networking: Principles, Protocols and Practice",
+    "redirect_link": "https://inl.info.ucl.ac.be/CNP3/"
+  },
+  {
+    "ebook_name": "The Linux Command Line",
+    "redirect_link": "https://linuxcommand.org/tlcl.php"
+  },
+  {
+    "ebook_name": "Programming Computer Vision with Python",
+    "redirect_link": "https://programmingcomputervision.com/"
+  },
+  {
+    "ebook_name": "Think Data Structures",
+    "redirect_link": "https://greenteapress.com/thinkdast/html/index.html"
+  },
+  {
+    "ebook_name": "Think Stats",
+    "redirect_link": "https://greenteapress.com/thinkstats2/html/index.html"
+  },
+  {
+    "ebook_name": "Introduction to Probability",
+    "redirect_link": "https://projects.iq.harvard.edu/stat110/home"
+  },
+  {
+    "ebook_name": "Nand2Tetris Book",
+    "redirect_link": "https://www.nand2tetris.org/book"
+  },
+  {
+    "ebook_name": "Database Systems Notes (Berkeley)",
+    "redirect_link": "https://cs186berkeley.net/resources/"
+  },
+  {
+    "ebook_name": "Computer Systems: CSAPP Labs",
+    "redirect_link": "https://csapp.cs.cmu.edu/3e/labs.html"
+  },
+  {
+    "ebook_name": "MIT Algorithms Lecture Notes",
+    "redirect_link": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/lecture-notes/"
+  },
+  {
+    "ebook_name": "Distributed Systems Book",
+    "redirect_link": "https://book.mixu.net/distsys/"
+  },
+  {
+    "ebook_name": "Full Stack Python",
+    "redirect_link": "https://www.fullstackpython.com/"
+  },
+  {
+    "ebook_name": "Python Data Science Handbook",
+    "redirect_link": "https://jakevdp.github.io/PythonDataScienceHandbook/"
+  },
+  {
+    "ebook_name": "Introduction to Machine Learning",
+    "redirect_link": "https://www.cs.cmu.edu/~tom/mlbook.html"
+  },
+  {
+    "ebook_name": "Reinforcement Learning: An Introduction",
+    "redirect_link": "http://incompleteideas.net/book/the-book.html"
+  },
+  {
+    "ebook_name": "Network Security Essentials Notes",
+    "redirect_link": "https://www.cs.ucf.edu/~czou/CIS3360.html"
+  },
+  {
+    "ebook_name": "Operating Systems Notes (MIT)",
+    "redirect_link": "https://pdos.csail.mit.edu/6.828/"
+  },
+  {
+    "ebook_name": "Computer Graphics Notes",
+    "redirect_link": "https://learnopengl.com/"
+  },
+  {
+    "ebook_name": "Cryptography Engineering Notes",
+    "redirect_link": "https://crypto.stanford.edu/~dabo/cryptobook/"
+  },
+  {
+    "ebook_name": "Introduction to Information Retrieval",
+    "redirect_link": "https://nlp.stanford.edu/IR-book/"
+  },
+  {
+    "ebook_name": "Speech and Language Processing",
+    "redirect_link": "https://web.stanford.edu/~jurafsky/slp3/"
+  },
+  {
+    "ebook_name": "Natural Language Processing with Python",
+    "redirect_link": "https://www.nltk.org/book/"
+  },
+  {
+    "ebook_name": "Open Data Structures",
+    "redirect_link": "https://opendatastructures.org/"
+  },
+  {
+    "ebook_name": "Structure and Design of Compilers",
+    "redirect_link": "https://www.cs.princeton.edu/~appel/modern/"
+  },
+  {
+    "ebook_name": "Game Programming Patterns",
+    "redirect_link": "https://gameprogrammingpatterns.com/"
+  },
+  {
+    "ebook_name": "Computer Vision Algorithms",
+    "redirect_link": "https://szeliski.org/Book/"
+  },
+  {
+    "ebook_name": "Modern Operating Systems Notes",
+    "redirect_link": "https://www.cs.vu.nl/~ast/books/mos2/"
+  },
+  {
+    "ebook_name": "Parallel Programming Book",
+    "redirect_link": "https://pp-book.github.io/"
+  },
+  {
+    "ebook_name": "Software Testing Guide",
+    "redirect_link": "https://www.softwaretestinghelp.com/"
+  },
+  {
+    "ebook_name": "Advanced Linux Programming",
+    "redirect_link": "https://mentorembedded.github.io/advancedlinuxprogramming/"
+  },
+  {
+    "ebook_name": "Unix Programming Environment Notes",
+    "redirect_link": "https://pubs.opengroup.org/onlinepubs/9699919799/"
+  },
+  {
+    "ebook_name": "Data Mining Concepts",
+    "redirect_link": "https://www-users.cs.umn.edu/~kumar/dmbook/index.php"
+  },
+  {
+    "ebook_name": "Big Data Systems",
+    "redirect_link": "https://lintool.github.io/bigdata-2016w/"
+  },
+  {
+    "ebook_name": "Cloud Computing Concepts",
+    "redirect_link": "https://berkeley-cloud.github.io/"
+  },
+  {
+    "ebook_name": "Web Security Book",
+    "redirect_link": "https://websec.readthedocs.io/"
+  },
+  {
+    "ebook_name": "Blockchain Basics",
+    "redirect_link": "https://bitcoinbook.cs.princeton.edu/"
+  },
+  {
+    "ebook_name": "Microservices Patterns",
+    "redirect_link": "https://microservices.io/book"
+  },
+  {
+    "ebook_name": "System Design Primer",
+    "redirect_link": "https://github.com/donnemartin/system-design-primer"
+  },
+  {
+    "ebook_name": "DevOps Handbook Resources",
+    "redirect_link": "https://itrevolution.com/the-devops-handbook/"
+  }
+]
